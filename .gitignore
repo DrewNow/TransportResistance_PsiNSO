@@ -1,0 +1,10 @@
+# Local ICSD inputs and derived tables -- not redistributed
+data/*.pickle
+icsd/
+
+# Figure/table outputs, generated downstream of the analysis
+plots/
+
+__pycache__/
+*.pyc
+.DS_Store
